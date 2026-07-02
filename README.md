@@ -44,7 +44,8 @@ void loop() {
   readVal = analogRead(A2);
   redVal = (255. / 1023.) * readVal;
   blueVal = 255 - redVal;
-
+  V2 =(5./1023.)*readVal;
+  Serial.println(V2);
   analogWrite(9, redVal);   
   analogWrite(10, blueVal);  
   analogWrite(11, 0);       
